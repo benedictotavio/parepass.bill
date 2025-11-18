@@ -2,7 +2,7 @@ package br.com.parepass.bill.controllers;
 
 import java.util.Map;
 
-import br.com.parepass.bill.services.IPaymentService;
+import br.com.parepass.bill.services.payment.IPaymentService;
 import jakarta.inject.Inject;
 import jakarta.json.Json;
 import jakarta.ws.rs.GET;
@@ -23,7 +23,6 @@ public class PaymentControllers {
     @GET
     @Produces(MediaType.APPLICATION_JSON)
     public String hello() {
-        paymentService.generatePixQrCode("123");
         return Json.createObjectBuilder(
                 Map.of("message", "Hello from Quarkus REST")).build().toString();
     }
