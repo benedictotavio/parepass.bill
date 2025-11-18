@@ -13,12 +13,8 @@ import jakarta.ws.rs.core.MediaType;
 @Path("/payment")
 public class PaymentControllers {
 
-    private final IPaymentService paymentService;
-
     @Inject
-    public PaymentControllers(IPaymentService paymentService) {
-        this.paymentService = paymentService;
-    }
+    private final IPaymentService paymentService;
 
     @GET
     @Produces(MediaType.APPLICATION_JSON)

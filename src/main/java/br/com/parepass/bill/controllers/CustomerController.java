@@ -35,4 +35,11 @@ public class CustomerController {
             return Response.status(Response.Status.BAD_REQUEST).build();
         }
     }
+
+    @GET
+    @Produces(MediaType.APPLICATION_JSON)
+    public Response getCustomers(){
+        var customers = this.customerService.getCustomers();
+        return Response.ok(customers).build();
+    }
 }

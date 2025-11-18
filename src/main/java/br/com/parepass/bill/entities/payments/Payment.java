@@ -1,9 +1,9 @@
-package br.com.parepass.bill.integrations.assas.model.payments;
+package br.com.parepass.bill.entities.payments;
 
 import java.util.Date;
 import java.util.List;
 
-import br.com.parepass.bill.integrations.assas.enums.BillingType;
+import br.com.parepass.bill.enums.BillingType;
 
 public class Payment {
     private String customer;

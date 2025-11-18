@@ -1,6 +1,6 @@
-package br.com.parepass.bill.integrations.assas.model.payments;
+package br.com.parepass.bill.entities.payments;
 
-import br.com.parepass.bill.integrations.assas.enums.DiscountType;
+import br.com.parepass.bill.enums.DiscountType;
 
 public class Discount {
     private String value;

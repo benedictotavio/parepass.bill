@@ -1,4 +1,4 @@
-package br.com.parepass.bill.integrations.assas.model.payments;
+package br.com.parepass.bill.entities.payments;
 
 public class Split {
 

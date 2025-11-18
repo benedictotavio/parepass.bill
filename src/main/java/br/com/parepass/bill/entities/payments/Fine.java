@@ -1,12 +1,12 @@
-package br.com.parepass.bill.integrations.assas.enums;
+package br.com.parepass.bill.entities.payments;
 
-public enum FineType {
+public enum Fine {
     FIXED("fixed"),
     PERCENTAGE("percentage");
 
     private final String type;
 
-    FineType(String type) {
+    Fine(String type) {
         this.type = type;
     }
 

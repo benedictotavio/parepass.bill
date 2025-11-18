@@ -1,4 +1,4 @@
-package br.com.parepass.bill.integrations.assas.enums;
+package br.com.parepass.bill.enums;
 
 public enum BillingType {
     UNDEFINED("undefined"),
