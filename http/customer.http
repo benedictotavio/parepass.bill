@@ -1,6 +1,6 @@
 @url = http://0.0.0.0:8080/customer
 
-GET {{url}} HTTP/1.1
+GET {{url}} HTTP/1.16
 Content-Type: application/json
 
 ### @name CreateCustomer

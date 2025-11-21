@@ -6,8 +6,18 @@ import java.util.List;
 import br.com.parepass.bill.enums.BillingType;
 
 public class Payment {
+    private String id;
     private String customer;
     private BillingType billingType;
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
     private double value;
     private Date dueDate;
     private String description;
@@ -77,6 +87,10 @@ public class Payment {
 
     public void setDueDate(Date dueDate) {
         this.dueDate = dueDate;
+    }
+
+    public void setDueDate(String dueDate) {
+        this.dueDate = new Date(Long.parseLong(dueDate));
     }
 
     public String getDescription() {

@@ -1,0 +1,16 @@
+@url = http://0.0.0.0:8080/subscriptions
+
+POST {{url}} HTTP/1.1
+Content-Type: application/json
+
+{
+  "customerId": "cus_000007232765",
+  "nextDueDate": "2025-11-18T00:00:00Z",
+  "billingType": "credit_card",
+  "cycle": "monthly",
+  "value": 100.00,
+  "description": "Monthly subscription for services",
+  "externalReference": "ext_ref_123",
+  "endDate": "2026-11-18T00:00:00Z",
+  "maxPayments": 12
+}
