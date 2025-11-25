@@ -7,5 +7,6 @@ import br.com.parepass.bill.entities.payments.Payment;
 
 public interface ISubscriptionService {
     public void createSubscription(CreateSubscriptionDTO subscription);
-    public List<Payment> listPaymentsBySubscriptionId(String subscriptionId); 
+    public List<Payment> listPaymentsBySubscriptionId(String subscriptionId);
+    public void cancelSubscription(String subscriptionId);
 }

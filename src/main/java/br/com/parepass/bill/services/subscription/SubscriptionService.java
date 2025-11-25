@@ -76,5 +76,9 @@ public class SubscriptionService implements ISubscriptionService {
         }
         return payments;
     }
-     
+
+    @Override
+    public void cancelSubscription(String subscriptionId) {
+        this.asaasSdk.subscription.removeSubscription(subscriptionId);
+    }
 }
